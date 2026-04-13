@@ -1,0 +1,2 @@
+# Python-homework
+Def tasks
